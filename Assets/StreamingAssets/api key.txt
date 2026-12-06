@@ -1,0 +1,11 @@
+{
+    "idleTimeoutSeconds": 30,
+    "defaultLanguage": "EN",
+    "groqApiKey": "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",
+    "chatModel": "openai/gpt-oss-120b",
+    "transcriptionModel": "whisper-large-v3-turbo",
+    "englishVoice": "en-US",
+    "arabicVoice": "ar-SA",
+    "speechRate": 0,
+    "speechVolume": 100
+}

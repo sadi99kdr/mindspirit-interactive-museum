@@ -1,0 +1,175 @@
+{
+  "attract": {"title": "Small ingot.\nExtraordinary story.", "touchToBegin": "Touch to begin →"},
+  "common": {
+    "mainMenuButton": "← Main menu",
+    "mainMenuButtonForward": "Main menu →",
+    "nextButton": "Next →"
+  },
+  "mainMenu": {
+    "title": "A world of aluminium. Where shall we start?",
+    "subtitle": "Choose your own discovery. I’m Noor — let’s explore together.",
+    "cards": [
+      {
+        "id": "timeline",
+        "title": "Timeline",
+        "description": "From first steps to new possibilities.",
+        "cta": "Explore the story →"
+      },
+      {
+        "id": "ingot",
+        "title": "3D Ingot",
+        "description": "Turn it, zoom in and look a little closer.",
+        "cta": "Explore the story →"
+      },
+      {
+        "id": "quiz",
+        "title": "Quiz",
+        "description": "Five questions. What will you discover?",
+        "cta": "Explore the story →"
+      }
+    ]
+  },
+  "timeline": {
+    "title": "Six moments. One evolving story.",
+    "subtitle": "Illustrative chronology",
+    "milestones": [
+      {
+        "year": "1975",
+        "title": "Founding of DUBAL",
+        "description": "Sheikh Rashid bin Saeed Al Maktoum established DUBAL to diversify Dubai's economy away from oil. Construction began at Jebel Ali the following year.",
+        "imagePath": "images/milestone_1.png"
+      },
+      {
+        "year": "1979",
+        "title": "First Aluminium Production Begins",
+        "description": "DUBAL officially started smelting operations at Jebel Ali with an initial capacity of 135,000 tonnes per year, marking the birth of primary aluminium manufacturing in the UAE.",
+        "imagePath": "images/milestone_2.png"
+      },
+      {
+        "year": "2007",
+        "title": "Establishment of Emirates Aluminium (EMAL)",
+        "description": "Abu Dhabi launched EMAL in Al Taweelah (KEZAD) as a joint venture between Mubadala and DUBAL, creating a second major smelting hub in the country.",
+        "imagePath": "images/milestone_3.png"
+      },
+      {
+        "year": "2013 – 2014",
+        "title": "Merger to Form Emirates Global Aluminium (EGA).",
+        "description": "DUBAL and EMAL merged to form Emirates Global Aluminium, uniting Dubai and Abu Dhabi's production assets under one national industrial champion.",
+        "imagePath": "images/milestone_4.png"
+      },
+      {
+        "year": "2019",
+        "title": "Start-Up of the Al Taweelah Alumina Refinery",
+        "description": "EGA launched the UAE's first alumina refinery in Abu Dhabi, reducing reliance on imported raw materials by converting bauxite ore into alumina domestically.",
+        "imagePath": "images/milestone_5.png"
+      },
+      {
+        "year": "2021",
+        "title": "World's First Solar-Powered Aluminium Production",
+        "description": "EGA became the first company globally to produce commercial aluminium branded as CelestiAL using solar power generated at the Mohammed bin Rashid Al Maktoum Solar Park.",
+        "imagePath": "images/milestone_6.png"
+      }
+    ]
+  },
+  "ingot": {
+    "title": "Meet the ingot.",
+    "subtitle": "A simple shape with a world of possibilities. Touch a number to find out more.",
+    "rotateHint": "One finger: rotate",
+    "zoomHint": "Pinch: zoom",
+    "resetViewButton": "Reset View",
+    "footerHint": "Hotspot cards reveal by tapping the model or another number",
+    "hotspots": [
+      {
+        "id": "hotspot_1",
+        "tag": "01 / LIGHTWEIGHT",
+        "title": "Light in your hand. Strong in use.",
+        "description": "Aluminium combines low weight with useful strength. That makes it a versatile choice for transport and buildings."
+      },
+      {
+        "id": "hotspot_2",
+        "tag": "02 / Recyclability",
+        "title": "Used once. Reborn forever.",
+        "description": "Aluminium can be melted down and reused endlessly without losing quality. That makes it a smart foundation for sustainable manufacturing."
+      },
+      {
+        "id": "hotspot_3",
+        "tag": "03 / Thermal & Electrical Conductivity",
+        "title": "Fast to transfer. Easy to shape.",
+        "description": "Aluminium moves heat and power efficiently while keeping structures light. That makes it an essential metal for electronics and cooling systems."
+      }
+    ]
+  },
+  "quiz": {
+    "title": "A little curiosity goes a long way.",
+    "subtitle": "Five questions. No timer. Just choose what you think.",
+    "progressFormat": "QUESTIONS {0} OF {1}",
+    "optionLabels": ["A", "B", "C", "D"],
+    "footerHint": "Tap one answer to reveal the result",
+    "questions": [
+      {
+        "question": "In which year did Dubai Aluminium (DUBAL) officially begin primary aluminium production at its Jebel Ali smelter?",
+        "options": [
+          "1971",
+          "1975",
+          "1979",
+          "1985"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Emirates Aluminium (EMAL) was established in 2007 as a major industrial joint venture. In which Abu Dhabi area is its primary smelter located?",
+        "options": [
+          "Jebel Ali Free Zone",
+          "Al Taweelah",
+          "Hamriyah Free Zone",
+          "Fujairah Industrial City"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "DUBAL and EMAL combined their operations to create Emirates Global Aluminium (EGA) during which multi-year milestone period?",
+        "options": [
+          "2005 – 2006",
+          "2009 – 2010",
+          "2016 – 2017",
+          "2013 – 2014"
+        ],
+        "correctIndex": 3
+      },
+      {
+        "question": "The Al Taweelah alumina refinery, which processes imported bauxite ore into alumina locally in the UAE, began commercial production in which year?",
+        "options": [
+          "2019",
+          "2015",
+          "2017",
+          "2021"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Why is aluminium widely used in aircraft manufacturing?",
+        "options": [
+          "It is heavy and dense",
+          "It is lightweight and strong when alloyed",
+          "It is highly magnetic",
+          "It is a poor conductor of electricity"
+        ],
+        "correctIndex": 1
+      }
+    ],
+    "results": {
+      "title": "Curiosity looks good on you.",
+      "subtitle": "You’ve completed the aluminium challenge.",
+      "scoreLabel": "YOUR SCORE",
+      "playAgainButton": "Play again",
+      "feedbackMessages": [
+        "Try again!",
+        "A spark of curiosity!",
+        "Good start!",
+        "Solid discovery!",
+        "Nicely discovered!",
+        "Master explorer!"
+      ]
+    }
+  }
+}
