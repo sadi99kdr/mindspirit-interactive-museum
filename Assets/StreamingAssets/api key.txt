@@ -1,7 +1,7 @@
 {
     "idleTimeoutSeconds": 30,
     "defaultLanguage": "EN",
-    "groqApiKey": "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",
+    "groqApiKey": "API_KEY",
     "chatModel": "openai/gpt-oss-120b",
     "transcriptionModel": "whisper-large-v3-turbo",
     "englishVoice": "en-US",
